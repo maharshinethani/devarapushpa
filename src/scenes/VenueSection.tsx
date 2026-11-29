@@ -8,7 +8,7 @@ import { Reveal } from '@/components/motion/Reveal';
 /* ------------------------------------------------------------------ */
 
 const GOOGLE_MAPS_URL =
-  'https://maps.app.goo.gl/t1pfdhtY3iixH1iq8?g_st=ac';
+  'https://maps.app.goo.gl/5PbvKjcmyhzUBwJH7?g_st=ac';
 
 /* ------------------------------------------------------------------ */
 /* Calendar Helpers                                                    */
