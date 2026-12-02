@@ -109,23 +109,23 @@ export function DearGuest() {
           </p>
 
           <a
-            href="https://mahaprasaddigicreations.netlify.app"
+            href="https://maharavidigicreations.netlify.app"
             target="_blank"
             rel="noopener noreferrer"
             className="mt-1 font-display text-sm font-semibold tracking-[0.18em] text-gold-soft transition-all duration-300 hover:tracking-[0.21em] hover:text-cream sm:text-base"
           >
-            MAHAPRASAD DIGI CREATIONS
+            MAHARAVI DIGI CREATIONS
           </a>
 
           <div className="mt-2.5 flex flex-wrap items-center justify-center gap-2.5 text-[11px] text-cream/75 sm:gap-3 sm:text-xs">
             <a
-              href="https://mahaprasaddigicreation.netlify.app"
+              href="https://maharavidigicreation.netlify.app"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 rounded-full border border-gold-soft/25 bg-white/[0.03] px-3 py-1 transition-all hover:border-gold-soft/60 hover:bg-gold-soft/10 hover:text-gold-soft"
             >
               <span className="text-[10px] text-gold-soft">🌐</span>
-              <span>mahaprasaddigicreations.netlify.app</span>
+              <span>maharavidigicreations.netlify.app</span>
             </a>
 
             <a
