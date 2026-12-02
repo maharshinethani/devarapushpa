@@ -125,7 +125,7 @@ export function DearGuest() {
               className="inline-flex items-center gap-1.5 rounded-full border border-gold-soft/25 bg-white/[0.03] px-3 py-1 transition-all hover:border-gold-soft/60 hover:bg-gold-soft/10 hover:text-gold-soft"
             >
               <span className="text-[10px] text-gold-soft">🌐</span>
-              <span>maharavidigicreations.netlify.app</span>
+              <span>maharavidigicreations.in</span>
             </a>
 
             <a
