@@ -114,7 +114,7 @@ export function DearGuest() {
             rel="noopener noreferrer"
             className="mt-1 font-display text-sm font-semibold tracking-[0.18em] text-gold-soft transition-all duration-300 hover:tracking-[0.21em] hover:text-cream sm:text-base"
           >
-            RCM DIGITAL SOLUTIONS
+            MAHAPRASAD DIGI CREATIONS
           </a>
 
           <div className="mt-2.5 flex flex-wrap items-center justify-center gap-2.5 text-[11px] text-cream/75 sm:gap-3 sm:text-xs">
